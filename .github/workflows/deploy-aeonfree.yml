@@ -74,8 +74,10 @@ jobs:
           protocol: ftp
           port: 21
           local-dir: ./_build/html/
-          # FTP account root. If the first test deploy lands the files
-          # somewhere the site does not serve from, change this to the
-          # subdomain's document root shown in cPanel File Manager
-          # (e.g. public_html/ or charlih.zya.me/).
-          server-dir: ./
+          # Document root for charlih.zya.me, found by listing the FTP
+          # server on 2026-12-04: the FTP account root holds the site's
+          # files only if they go in htdocs/ (it contains the host's
+          # "files for your website should be uploaded here!" marker and
+          # the placeholder index2.html). The account root itself has a
+          # "DO NOT UPLOAD FILES HERE" marker and is not served.
+          server-dir: /htdocs/
