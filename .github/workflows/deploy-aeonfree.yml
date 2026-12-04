@@ -1,0 +1,81 @@
+name: Deploy to AeonFree (backup)
+
+# Mirror of the GitHub Pages deploy, but uploads the built site to the
+# AeonFree backup host (http://charlih.zya.me) over FTP instead.
+# The FTP password lives in the repo secret FTP_PASSWORD, which Charlih
+# enters himself at Settings -> Secrets and variables -> Actions.
+# Server + username are not secrets, so they are written out here.
+#
+# Triggers mirror deploy.yml: every push to main, plus the YouTube
+# view-count updater (its bot commits do not fire push events, so the
+# workflow_run trigger is what keeps the backup in sync after those).
+on:
+  push:
+    branches:
+      - main
+  workflow_run:
+    workflows: ["Update YouTube view counts"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "aeonfree"
+  cancel-in-progress: false
+
+jobs:
+  deploy-aeonfree:
+    # On workflow_run, only deploy when the updater actually succeeded.
+    # (On push / manual dispatch this condition is always true.)
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22.x
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install feedgen pyyaml
+
+      - name: Install MyST Markdown
+        run: npm install -g mystmd
+
+      - name: Build HTML Assets
+        run: myst build --html
+
+      - name: Generate RSS and Atom feeds
+        run: python generate_rss.py
+
+      - name: Inject Giscus comments into blog posts
+        run: python inject_comments.py
+
+      - name: Copy static files
+        run: |
+          cp CNAME ./_build/html/ 2>/dev/null || true
+          # Images referenced by raw HTML pages (e.g. C/Chinese_language.html)
+          # are not copied by MyST, so copy them to the matching site path
+          mkdir -p ./_build/html/C
+          cp -r C/images ./_build/html/C/images 2>/dev/null || true
+
+      - name: Deploy to AeonFree via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
+        with:
+          server: ftp.hstn.me
+          username: mseet_43607661
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          port: 21
+          local-dir: ./_build/html/
+          # FTP account root. If the first test deploy lands the files
+          # somewhere the site does not serve from, change this to the
+          # subdomain's document root shown in cPanel File Manager
+          # (e.g. public_html/ or charlih.zya.me/).
+          server-dir: ./
