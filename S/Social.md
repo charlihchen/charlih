@@ -22,20 +22,20 @@ exports:
 
 ## List
 
-- Facebook
-- Instagram
-- Threads
-- YouTube
-- Bilibili
-- LinkedIn
-- Tiktok
-- Telegram
-- X (former Twitter)
-- Teams (former Skype)
-- Discord
-- Line
-- Zoom
-- FaceTime
+- [Facebook](https://www.facebook.com/charlih.chen/)
+- [Instagram](https://www.instagram.com/charlih_chen/)
+- [Threads](https://charlih.com/s/social)
+- [YouTube](https://www.youtube.com/c/CharlihChen)
+- [Bilibili]()
+- [LinkedIn](https://www.linkedin.com/in/charlih)
+- [Tiktok](https://www.tiktok.com/@charlih_chen)
+- [Telegram](https://charlih.com/s/social)
+- [X (former Twitter)](https://x.com/charlih_chen)
+- [Teams (former Skype)](https://charlih.com/s/social)
+- [Discord](https://charlih.com/s/social)
+- [Line](https://charlih.com/s/social)
+- [Zoom](https://charlih.com/s/social)
+- [FaceTime](https://charlih.com/s/social)
 
 ## Icon
 
