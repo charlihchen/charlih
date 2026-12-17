@@ -106,3 +106,18 @@ language: {
 
 * 原聲原影
 * 非原聲原影
+
+```
+{
+  "type": "object",
+  "properties": {
+    "radioGroup": {
+      "type": "string",
+      "tag#2": [
+        "原聲原影",
+        "非原聲原影"
+      ]
+    }
+  }
+}
+```
