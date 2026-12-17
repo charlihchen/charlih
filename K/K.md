@@ -48,6 +48,15 @@ song
   }
 ```
 
+https://jsonforms.io/docs/multiple-choice/
+
+```
+plainEnum: {
+  type: 'language',
+  enum: ['國語','台語','客語','原住民語','粵語','英語','日語','韓語']
+}
+```
+
 ### dropdown list for language, tag#1, tag#2...
 
 #### language
