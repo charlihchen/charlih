@@ -51,8 +51,8 @@ song
 https://jsonforms.io/docs/multiple-choice/
 
 ```
-plainEnum: {
-  type: 'language',
+language: {
+  type: 'string',
   enum: ['國語','台語','客語','原住民語','粵語','英語','日語','韓語']
 }
 ```
