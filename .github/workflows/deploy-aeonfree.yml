@@ -65,7 +65,13 @@ jobs:
           mkdir -p ./_build/html/C
           cp -r C/images ./_build/html/C/images 2>/dev/null || true
 
-      - name: Deploy to AeonFree via FTP
+      # AeonFree's FTP data connection intermittently stalls during the
+      # large sync (Dec 16-17, 2026: repeated "Timeout (data socket)").
+      # Give each FTP operation up to 2 minutes and retry the whole sync
+      # up to 3 attempts before failing the workflow.
+      - name: Deploy to AeonFree via FTP (attempt 1)
+        id: ftp_attempt_1
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
           server: ftp.hstn.me
@@ -73,6 +79,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: 21
+          timeout: 120000
           local-dir: ./_build/html/
           # Document root for charlih.zya.me, found by listing the FTP
           # server on 2026-12-04: the FTP account root holds the site's
@@ -80,4 +87,40 @@ jobs:
           # "files for your website should be uploaded here!" marker and
           # the placeholder index2.html). The account root itself has a
           # "DO NOT UPLOAD FILES HERE" marker and is not served.
+          server-dir: /htdocs/
+
+      - name: Wait before FTP retry 2
+        if: steps.ftp_attempt_1.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to AeonFree via FTP (attempt 2)
+        id: ftp_attempt_2
+        if: steps.ftp_attempt_1.outcome == 'failure'
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
+        with:
+          server: ftp.hstn.me
+          username: mseet_43607661
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          port: 21
+          timeout: 120000
+          local-dir: ./_build/html/
+          server-dir: /htdocs/
+
+      - name: Wait before FTP retry 3
+        if: steps.ftp_attempt_2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to AeonFree via FTP (attempt 3)
+        if: steps.ftp_attempt_2.outcome == 'failure'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
+        with:
+          server: ftp.hstn.me
+          username: mseet_43607661
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          port: 21
+          timeout: 120000
+          local-dir: ./_build/html/
           server-dir: /htdocs/
