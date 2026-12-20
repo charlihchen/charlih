@@ -42,9 +42,9 @@ DIY KTV created by Charlih Chen so far :)
 | 5 | <a href="https://www.youtube.com/watch?v=Kuy3xXdNjIE"><img src="https://img.youtube.com/vi/Kuy3xXdNjIE/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Glee Cast | [Arthur's Theme<br>(Best That You Can Do) ver2](https://youtu.be/Kuy3xXdNjIE) | Jun 29, 2025 | 20 |
 | 6 | <a href="https://www.youtube.com/watch?v=yiqKcSb8L70"><img src="https://img.youtube.com/vi/yiqKcSb8L70/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Glee Cast | [Arthur's Theme<br>(Best That You Can Do)](https://youtu.be/yiqKcSb8L70) | Jun 21, 2025 | 26 |
 | 7 | <a href="https://www.youtube.com/watch?v=G6p3-4bbLco"><img src="https://img.youtube.com/vi/G6p3-4bbLco/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Alizée | [La Isla Bonita](https://youtu.be/G6p3-4bbLco) | Jun 14, 2026 | 241 |
-| 8 | <a href="https://www.youtube.com/watch?v=q79MY0dmCVM"><img src="https://img.youtube.com/vi/q79MY0dmCVM/0.jpg" alt="YouTube Video" width="100" height="50"></a> | The Police | [Every Breath You Take](https://youtu.be/q79MY0dmCVM) | Jun 5, 2026 | 187 |
+| 8 | <a href="https://www.youtube.com/watch?v=q79MY0dmCVM"><img src="https://img.youtube.com/vi/q79MY0dmCVM/0.jpg" alt="YouTube Video" width="100" height="50"></a> | The Police | [Every Breath You Take](https://youtu.be/q79MY0dmCVM) | Jun 5, 2026 | 194 |
 | 9 | <a href="https://www.youtube.com/watch?v=JlTI4eNvue4"><img src="https://img.youtube.com/vi/JlTI4eNvue4/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 陳淑樺 | [Sukiyaki<br>(It's all because of you)](https://youtu.be/JlTI4eNvue4) | May 6, 2026 | 335 |
-| 10 | <a href="https://www.youtube.com/watch?v=EREDYcJrAuQ"><img src="https://img.youtube.com/vi/EREDYcJrAuQ/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 台大合唱團 | [如果明天就是下一生](https://youtu.be/EREDYcJrAuQ) | Mar 10, 2026 | 288 |
+| 10 | <a href="https://www.youtube.com/watch?v=EREDYcJrAuQ"><img src="https://img.youtube.com/vi/EREDYcJrAuQ/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 台大合唱團 | [如果明天就是下一生](https://youtu.be/EREDYcJrAuQ) | Mar 10, 2026 | 289 |
 
 ## 2024
 
@@ -56,7 +56,7 @@ DIY KTV created by Charlih Chen so far :)
 | 4 | <a href="https://www.youtube.com/watch?v=hHQ2ruygNyc"><img src="https://img.youtube.com/vi/hHQ2ruygNyc/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Starship | [Nothing's Gonna Stop Us Now](https://youtu.be/hHQ2ruygNyc) | Sep 13, 2024 | 357 |
 | 5 | <a href="https://www.youtube.com/watch?v=V1LyvQAc2YY"><img src="https://img.youtube.com/vi/V1LyvQAc2YY/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Mariah Carey | [Without You](https://youtu.be/V1LyvQAc2YY) | Sep 8, 2024 | 2851 |
 | 6 | <a href="https://www.youtube.com/watch?v=8WyXDVXuHvU"><img src="https://img.youtube.com/vi/8WyXDVXuHvU/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 木樓合唱團 | [如果明天就是下一生](https://youtu.be/8WyXDVXuHvU) | Sep 2, 2024 | 342 |
-| 7 | <a href="https://www.youtube.com/watch?v=qqc7o7Bl0gw"><img src="https://img.youtube.com/vi/qqc7o7Bl0gw/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 拔萃歌咏團 | [如果明天就是下一生](https://youtu.be/qqc7o7Bl0gw) | Aug 25, 2024 | 199 |
+| 7 | <a href="https://www.youtube.com/watch?v=qqc7o7Bl0gw"><img src="https://img.youtube.com/vi/qqc7o7Bl0gw/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 拔萃歌咏團 | [如果明天就是下一生](https://youtu.be/qqc7o7Bl0gw) | Aug 25, 2024 | 202 |
 | 8 | <a href="https://www.youtube.com/watch?v=_sS7iI3mlg4"><img src="https://img.youtube.com/vi/_sS7iI3mlg4/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Quirky Pop | [Make It a Beautiful Day](https://youtu.be/_sS7iI3mlg4) | Jul 30, 2024 | 2689 |
 
 ## 2022
